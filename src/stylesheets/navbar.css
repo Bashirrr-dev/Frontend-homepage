@@ -1,0 +1,58 @@
+/* navbar.css */
+
+.custom-navbar {
+  background-color: #1f1f1f;
+  padding: 0.8rem 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.custom-navbar .navbar-brand {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 1.4rem;
+  letter-spacing: 0.5px;
+}
+
+.custom-navbar .navbar-brand:hover {
+  color: #00d4ff;
+}
+
+.custom-navbar .nav-link {
+  color: #cccccc;
+  margin-left: 1rem;
+  transition: color 0.2s ease;
+}
+
+.custom-navbar .nav-link:hover {
+  color: #ffffff;
+}
+
+.navbar-toggler {
+  border: none;
+  background: transparent;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.navbar-toggler-icon {
+  filter: invert(100%);
+}
+
+.nav-link.active {
+  color: #00d4ff !important;
+  font-weight: 600;
+  border-bottom: 2px solid #00d4ff;
+}
+
+.navbar-logo {
+  height: 40px; /* Adjust as needed */
+  width: auto; /* Maintain aspect ratio */
+  transition: all 0.3s ease; /* Optional: for hover effects */
+}
+
+/* Optional: Add hover effect */
+.navbar-brand:hover .navbar-logo {
+  opacity: 0.8;
+}
